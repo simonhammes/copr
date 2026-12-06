@@ -2,7 +2,7 @@
 
 Name: starship
 # renovate: datasource=github-releases depName=starship/starship
-Version: 1.27.0
+Version: 1.28.0
 Release: 1%{?dist}
 Summary: The minimal, blazing-fast, and infinitely customizable prompt for any shell
 
